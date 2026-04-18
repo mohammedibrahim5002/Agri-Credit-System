@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-04-18T11:12:15.926894",
+  "raw_shape": [
+    2000,
+    32
+  ],
+  "clean_shape": [
+    2000,
+    43
+  ],
+  "null_pct_raw": 0.0,
+  "null_pct_clean": 0.0,
+  "outliers_capped": 567,
+  "class_balance": {
+    "1": 1819,
+    "0": 181
+  },
+  "data_source_timings_s": {
+    "kgis_soil_s": 0.0,
+    "kgis_gw_s": 0.0,
+    "kgis_land_s": 0.0,
+    "sentinel2_scene_s": 0.0,
+    "sentinel2_ts_s": 0.0,
+    "landsat_hist_s": 0.0,
+    "total_s": 0.0
+  },
+  "validation": {
+    "elapsed_s": 0.0042,
+    "passed": [
+      "Column present: area_acres",
+      "Column present: ndvi_mean",
+      "Column present: ndvi_std",
+      "Column present: ndvi_max",
+      "Column present: evi_mean",
+      "Column present: ndwi_mean",
+      "Column present: cloud_free_obs",
+      "Column present: gw_depth_m",
+      "Column present: gw_depth_std",
+      "Column present: soil_ph",
+      "Column present: soil_organic_c",
+      "Column present: ls_ndvi_slope",
+      "Column present: lst_mean_c",
+      "Column present: loan_requested",
+      "Column present: years_farming",
+      "area_acres: range OK",
+      "ndvi_mean: range OK",
+      "gw_depth_m: range OK",
+      "soil_ph: range OK",
+      "loan_requested: range OK",
+      "years_farming: range OK"
+    ],
+    "warnings": [],
+    "errors": [],
+    "null_pct": 0.0,
+    "n_rows": 2000,
+    "n_cols": 32
+  },
+  "feature_stats": {
+    "area_acres": {
+      "mean": 7.813,
+      "std": 4.2461,
+      "p1": 0.58,
+      "p99": 14.84
+    },
+    "ndvi_mean": {
+      "mean": 0.5632,
+      "std": 0.1813,
+      "p1": 0.2564,
+      "p99": 0.872
+    },
+    "ndvi_std": {
+      "mean": 0.069,
+      "std": 0.0288,
+      "p1": 0.0208,
+      "p99": 0.1184
+    },
+    "ndvi_max": {
+      "mean": 0.7264,
+      "std": 0.1301,
+      "p1": 0.5051,
+      "p99": 0.9465
+    },
+    "evi_mean": {
+      "mean": 0.4781,
+      "std": 0.1605,
+      "p1": 0.2055,
+      "p99": 0.7451
+    },
+    "ndwi_mean": {
+      "mean": 0.2076,
+      "std": 0.2015,
+      "p1": -0.143,
+      "p99": 0.5438
+    },
+    "cloud_free_obs": {
+      "mean": 8.078,
+      "std": 3.1872,
+      "p1": 3.0,
+      "p99": 13.0
+    },
+    "gw_depth_m": {
+      "mean": 14.9489,
+      "std": 0.0,
+      "p1": 14.9489,
+      "p99": 14.9489
+    },
+    "gw_depth_std": {
+      "mean": 4.4794,
+      "std": 0.0,
+      "p1": 4.4794,
+      "p99": 4.4794
+    },
+    "soil_ph": {
+      "mean": 6.9,
+      "std": 0.0,
+      "p1": 6.9,
+      "p99": 6.9
+    },
+    "soil_organic_c": {
+      "mean": 1.0448,
+      "std": 0.0,
+      "p1": 1.0448,
+      "p99": 1.0448
+    },
+    "ls_ndvi_slope": {
+      "mean": 0.0001,
+      "std": 0.0,
+      "p1": 0.0001,
+      "p99": 0.0001
+    },
+    "lst_mean_c": {
+      "mean": 29.9919,
+      "std": 0.0,
+      "p1": 29.9919,
+      "p99": 29.9919
+    },
+    "loan_requested": {
+      "mean": 260842.0,
+      "std": 138671.1862,
+      "p1": 29000.0,
+      "p99": 494000.0
+    },
+    "years_farming": {
+      "mean": 19.648,
+      "std": 11.2787,
+      "p1": 1.0,
+      "p99": 39.0
+    }
+  }
+}
