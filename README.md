@@ -1,4 +1,6 @@
-# AgroCredit Intelligence System
+# Machine LEarning Project
+
+## AgroCredit Intelligence System
 
 ## ML Course Project — Geospatial Credit Scoring for Rural Banking
 
